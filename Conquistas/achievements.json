@@ -1,0 +1,202 @@
+{
+  "easter_egg_1": {
+	"icon": "res://Conquistas/Ícones/encontre_gooey.png",
+	"secret": true,
+	"name": {
+	  "pt_BR": "Encontre Gooey!",
+	  "pt": "Encontra o Gooey!",
+	  "en": "Find Gooey",
+	  "es": "¡Encuentra a Gooey!",
+	  "fr": "Trouvez Gooey !",
+	  "fr_CA": "Trouvez Gooey !",
+	  "jp": "グーイを見つけよう！"
+	},
+	"description": {
+	  "pt_BR": "Encontre essa criaturinha adorável",
+	  "pt": "Encontra esta criaturinha adorável",
+	  "en": "Find this adorable little creature.",
+	  "es": "Encuentra esta adorable criaturita.",
+	  "fr": "Trouvez cette adorable petite créature.",
+	  "fr_CA": "Trouvez cette adorable petite créature.",
+	  "jp": "このかわいい小さな生き物を見つけよう。"
+	}
+  },
+
+  "alpha": {
+	"icon": "res://Conquistas/Ícones/Alpha.png",
+	"secret": true,
+	"name": {
+	  "pt_BR": "Alpha!",
+	  "pt": "Alpha!",
+	  "en": "Alpha",
+	  "es": "Alpha",
+	  "fr": "Alpha",
+	  "fr_CA": "Alpha",
+	  "jp": "アルファ"
+	},
+	"description": {
+	  "pt_BR": "Alpha!",
+	  "pt": "Alpha!",
+	  "en": "Alpha!",
+	  "es": "¡Alpha!",
+	  "fr": "Alpha !",
+	  "fr_CA": "Alpha !",
+	  "jp": "アルファ！"
+	}
+  },
+  "destino_cruel": {
+	"icon": "res://Conquistas/Ícones/destino_cruel.png",
+	"secret": true,
+	"name": {
+	  "pt_BR": "Destino cruel",
+	  "pt": "Destino cruel",
+	  "en": "Cruel fate",
+	  "es": "Destino cruel",
+	  "fr": "Destin cruel",
+	  "fr_CA": "Destin cruel",
+	  "jp": "残酷な運命"
+	},
+	"description": {
+	  "pt_BR": "Morra pelo menos uma vez",
+	  "pt": "Morra pelo menos uma vez",
+	  "en": "Die at least once.",
+	  "es": "Morir al menos una vez.",
+	  "fr": "Mourir au moins une fois.",
+	  "fr_CA": "Mourir au moins une fois.",
+	  "jp": "少なくとも一度は死ぬ。"
+	}
+  },
+
+"como_vou_sair": {
+	"icon": "res://Conquistas/Ícones/como_vou_sair.png",
+	"secret": true,
+	"name": {
+	  "pt_BR": "Como vou sair daqui?",
+	  "pt": "Como vou sair daqui?",
+	  "en": "How will I get out of here?",
+	  "es": "¿Cómo voy a salir de aquí?",
+	  "fr": "Comment vais-je sortir d'ici ?",
+	  "fr_CA": "Comment vais-je sortir d'ici ?",
+	  "jp": "ここからどうやって出るの？"
+	},
+	"description": {
+	  "pt_BR": "Como cê chegou aí?",
+	  "pt": "Como você chegou aí?",
+	  "en": "How did you even get there?",
+	  "es": "¿Cómo llegaste ahí?",
+	  "fr": "Comment es-tu arrivé là ?",
+	  "fr_CA": "Comment es-tu arrivé là ?",
+	  "jp": "どうやってそこに行ったの？"
+	}
+},
+"beta": {
+	"icon": "res://Conquistas/Ícones/Beta.png",
+	"secret": true,
+	"name": {
+	  "pt_BR": "Beta!",
+	  "pt": "Beta!",
+	  "en": "Beta!",
+	  "es": "¡Beta!",
+	  "fr": "Bêta !",
+	  "fr_CA": "Bêta !",
+	  "jp": "ベータ！"
+	},
+	"description": {
+	  "pt_BR": "Jogue durante a fase beta!",
+	  "pt": "Jogue durante a fase beta!",
+	  "en": "Play during the beta phase!",
+	  "es": "¡Juega durante la fase beta!",
+	  "fr": "Jouez pendant la phase bêta !",
+	  "fr_CA": "Jouez pendant la phase bêta !",
+	  "jp": "ベータ期間中にプレイしよう！"
+	}
+},
+"final_ruim": {
+	"icon": "res://Conquistas/Ícones/Final ruim.png",
+	"secret": true,
+"name": {
+  "pt_BR": "Final Ruim",
+  "pt": "Final Mau",
+  "en": "Bad Ending",
+  "es": "Final Malo",
+  "fr": "Mauvaise Fin",
+  "fr_CA": "Mauvaise Fin",
+  "jp": "バッドエンド"
+},
+"description": {
+  "pt_BR": "Consiga o final ruim",
+  "pt": "Consiga o final mau",
+  "en": "Get the bad ending",
+  "es": "Consigue el final malo",
+  "fr": "Obtenez la mauvaise fin",
+  "fr_CA": "Obtenez la mauvaise fin",
+  "jp": "バッドエンドを見よう！"
+	}
+},
+"final_neutro": {
+	"icon": "res://Conquistas/Ícones/Final neutro.png",
+	"secret": true,
+"name": {
+  "pt_BR": "Final Neutro",
+  "pt": "Final Neutro",
+  "en": "Neutral Ending",
+  "es": "Final Neutral",
+  "fr": "Fin Neutre",
+  "fr_CA": "Fin Neutre",
+  "jp": "ニュートラルエンド"
+},
+"description": {
+  "pt_BR": "Consiga o final neutro",
+  "pt": "Consiga o final neutro",
+  "en": "Get the neutral ending",
+  "es": "Consigue el final neutral",
+  "fr": "Obtenez la fin neutre",
+  "fr_CA": "Obtenez la fin neutre",
+  "jp": "ニュートラルエンドを見よう！"
+	}
+},
+"final_bom": {
+	"icon": "res://Conquistas/Ícones/Final bom.png",
+	"secret": true,
+"name": {
+  "pt_BR": "Final Bom",
+  "pt": "Final Bom",
+  "en": "Good Ending",
+  "es": "Final Bueno",
+  "fr": "Bonne Fin",
+  "fr_CA": "Bonne Fin",
+  "jp": "グッドエンド"
+},
+"description": {
+  "pt_BR": "Consiga o final bom",
+  "pt": "Consiga o final bom",
+  "en": "Get the good ending",
+  "es": "Consigue el final bueno",
+  "fr": "Obtenez la bonne fin",
+  "fr_CA": "Obtenez la bonne fin",
+  "jp": "グッドエンドを見よう！"
+	}
+},
+"final_secreto": {
+	"icon": "res://Conquistas/Ícones/Final secreto.png",
+	"secret": true,
+"name": {
+  "pt_BR": "Final Secreto",
+  "pt": "Final Bom",
+  "en": "Good Ending",
+  "es": "Final Bueno",
+  "fr": "Bonne Fin",
+  "fr_CA": "Bonne Fin",
+  "jp": "グッドエンド"
+},
+"description": {
+  "pt_BR": "Você é paciente",
+  "pt": "Consiga o final bom",
+  "en": "Get the good ending",
+  "es": "Consigue el final bueno",
+  "fr": "Obtenez la bonne fin",
+  "fr_CA": "Obtenez la bonne fin",
+  "jp": "グッドエンドを見よう！"
+	}
+}
+}

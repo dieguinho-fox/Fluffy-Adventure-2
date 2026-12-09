@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://dm5v7yitx6pb"]
+
+[ext_resource type="Script" uid="uid://humtcmudl176" path="res://Scripts/GDScript/mobile_controls.gd" id="1_lrsxq"]
+[ext_resource type="Texture2D" uid="uid://bgs0auwn6co7v" path="res://Interface/Celular e Tablet/Controles/left.png" id="2_1vfi2"]
+[ext_resource type="Texture2D" uid="uid://iixlm1b8cort" path="res://Interface/Celular e Tablet/Controles/left_pressed.png" id="3_3g0d2"]
+[ext_resource type="Texture2D" uid="uid://0nwklv2d8w4h" path="res://Interface/Celular e Tablet/Controles/right.png" id="4_68seo"]
+[ext_resource type="Texture2D" uid="uid://be87cstnorlfa" path="res://Interface/Celular e Tablet/Controles/right_pressed.png" id="5_hgtk5"]
+[ext_resource type="Texture2D" uid="uid://t4bupaiwjoyp" path="res://Interface/Celular e Tablet/Controles/up.png" id="6_btwpj"]
+[ext_resource type="Texture2D" uid="uid://cftq8qe7av475" path="res://Interface/Celular e Tablet/Controles/up_pressed.png" id="7_audba"]
+[ext_resource type="Texture2D" uid="uid://yt5rqe7ngntd" path="res://Interface/Celular e Tablet/Controles/down.png" id="8_cb2fc"]
+[ext_resource type="Texture2D" uid="uid://c0vwu1he4ct81" path="res://Interface/Celular e Tablet/Controles/pause_PRESSED.png" id="8_qtojp"]
+[ext_resource type="Script" uid="uid://dkj1mkpl0hmd4" path="res://Scripts/GDScript/ui_dash.gd" id="9_51n0o"]
+[ext_resource type="FontFile" uid="uid://bjw68y3gx2d3k" path="res://Fontes/RevMiniPixel.ttf" id="9_fe0ie"]
+[ext_resource type="Texture2D" uid="uid://cjb3gchil8huo" path="res://Interface/Celular e Tablet/Controles/down_pressed.png" id="9_tswnn"]
+[ext_resource type="Texture2D" uid="uid://dsgm2jrbs8rd1" path="res://Interface/Celular e Tablet/Controles/jump.png" id="10_qarhf"]
+[ext_resource type="Texture2D" uid="uid://hubxtpy0fh6x" path="res://Interface/Celular e Tablet/Controles/jump_pressed.png" id="11_68seo"]
+[ext_resource type="Texture2D" uid="uid://c3tqkgf4rcftb" path="res://Interface/Celular e Tablet/Controles/pause.png" id="12_hpsgc"]
+[ext_resource type="Texture2D" uid="uid://b46r7ramtb5hk" path="res://Interface/Celular e Tablet/Controles/dash.png" id="14_1rdgr"]
+[ext_resource type="Texture2D" uid="uid://bdq67ijn6hkig" path="res://Interface/Celular e Tablet/Controles/dash_pressed.png" id="15_hgtk5"]
+[ext_resource type="Texture2D" uid="uid://8h4hn8f2tkhd" path="res://Interface/Celular e Tablet/Controles/interact.png" id="18_8n8ap"]
+[ext_resource type="Texture2D" uid="uid://bywa6r7nufa0" path="res://Interface/Celular e Tablet/Controles/interact_pressed.png" id="19_u3gsy"]
+[ext_resource type="Texture2D" uid="uid://boealp3aukmt" path="res://Interface/Celular e Tablet/Controles/advance.png" id="20_btwpj"]
+[ext_resource type="Texture2D" uid="uid://b5sg2jru5j4sc" path="res://Interface/Celular e Tablet/Controles/advance_pressed.png" id="21_audba"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3sytw"]
+font = ExtResource("9_fe0ie")
+font_size = 250
+outline_size = 50
+outline_color = Color(0, 0, 0, 1)
+
+[node name="mobile controls" type="CanvasLayer" unique_id=1044015296]
+layer = 9998
+script = ExtResource("1_lrsxq")
+
+[node name="ui_left" type="TouchScreenButton" parent="." unique_id=2140230329]
+position = Vector2(0, 513)
+scale = Vector2(0.45, 0.45)
+texture_normal = ExtResource("2_1vfi2")
+texture_pressed = ExtResource("3_3g0d2")
+passby_press = true
+action = "andar_esquerda"
+
+[node name="ui_right" type="TouchScreenButton" parent="." unique_id=1704389162]
+position = Vector2(341, 513)
+scale = Vector2(0.45, 0.45)
+texture_normal = ExtResource("4_68seo")
+texture_pressed = ExtResource("5_hgtk5")
+passby_press = true
+action = "andar_direita"
+
+[node name="ui_up" type="TouchScreenButton" parent="." unique_id=823826496]
+position = Vector2(170, 298)
+scale = Vector2(0.45, 0.45)
+texture_normal = ExtResource("6_btwpj")
+texture_pressed = ExtResource("7_audba")
+passby_press = true
+action = "olhar_cima"
+
+[node name="ui_down" type="TouchScreenButton" parent="." unique_id=927151889]
+position = Vector2(170, 729.00006)
+scale = Vector2(0.45, 0.45)
+texture_normal = ExtResource("8_cb2fc")
+texture_pressed = ExtResource("9_tswnn")
+passby_press = true
+action = "olhar_baixo"
+
+[node name="ui_jump" type="TouchScreenButton" parent="." unique_id=449953712]
+position = Vector2(1689.0001, 721)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("10_qarhf")
+texture_pressed = ExtResource("11_68seo")
+action = "ui_accept"
+
+[node name="ui_pause" type="TouchScreenButton" parent="." unique_id=961973625]
+position = Vector2(1728, 0)
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("12_hpsgc")
+texture_pressed = ExtResource("8_qtojp")
+action = "ui_cancel"
+
+[node name="ui_dash" type="TouchScreenButton" parent="." unique_id=1024584930]
+position = Vector2(1712.0001, 491)
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("14_1rdgr")
+texture_pressed = ExtResource("15_hgtk5")
+passby_press = true
+action = "dash"
+script = ExtResource("9_51n0o")
+
+[node name="cooldown" type="Label" parent="ui_dash" unique_id=127972973 groups=["ignore_language_font"]]
+offset_left = 223.9993
+offset_top = 264.00006
+offset_right = 598.99927
+offset_bottom = 515.00006
+text = "5.0"
+label_settings = SubResource("LabelSettings_3sytw")
+
+[node name="ui_dialog" type="TouchScreenButton" parent="." unique_id=1999822846]
+visible = false
+position = Vector2(1727, 270)
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("18_8n8ap")
+texture_pressed = ExtResource("19_u3gsy")
+action = "interact"
+
+[node name="ui_advance" type="TouchScreenButton" parent="." unique_id=1933731277]
+visible = false
+position = Vector2(1529, 270)
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("20_btwpj")
+texture_pressed = ExtResource("21_audba")
+action = "advance_message"

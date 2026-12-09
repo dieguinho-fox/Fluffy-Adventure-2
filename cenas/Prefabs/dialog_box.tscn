@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://daslgxph488kx"]
+
+[ext_resource type="Texture2D" uid="uid://wwxiu2henh0l" path="res://Sprites/Dialog/Dialog_Box(16 x 16).png" id="1_ft2q5"]
+[ext_resource type="Script" uid="uid://ohqli0ouwqvt" path="res://Scripts/GDScript/dialog_box.gd" id="1_yveno"]
+[ext_resource type="FontFile" uid="uid://bjw68y3gx2d3k" path="res://Fontes/RevMiniPixel.ttf" id="2_yveno"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_b28lv"]
+font = ExtResource("2_yveno")
+font_size = 42
+font_color = Color(0, 0, 0, 1)
+outline_size = 8
+outline_color = Color(1, 0.9254902, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_yveno"]
+font = ExtResource("2_yveno")
+font_size = 50
+font_color = Color(0, 0, 0, 1)
+outline_size = 10
+outline_color = Color(1, 0.9254902, 0, 1)
+
+[node name="dialog_box" type="MarginContainer" unique_id=1705323710]
+z_index = 4096
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -851.0
+offset_top = 49.0
+offset_right = 850.75
+offset_bottom = 427.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yveno")
+
+[node name="background" type="NinePatchRect" parent="." unique_id=1796055342]
+layout_mode = 2
+texture = ExtResource("1_ft2q5")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="label_margin" type="MarginContainer" parent="." unique_id=1048328818]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="text_label" type="Label" parent="label_margin" unique_id=1533905651]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_b28lv")
+horizontal_alignment = 1
+
+[node name="character_name" type="Label" parent="label_margin" unique_id=1312377087]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+label_settings = SubResource("LabelSettings_yveno")
+horizontal_alignment = 1
+
+[node name="letter_timer_display" type="Timer" parent="." unique_id=963512379]
+one_shot = true
+
+[connection signal="timeout" from="letter_timer_display" to="." method="_on_letter_timer_display_timeout"]

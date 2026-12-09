@@ -1,0 +1,14 @@
+{
+  "alpha": {
+	"version": "1.0.0b",
+	"url": "https://fluffy-adventure.kesug.com/Atualiza%C3%A7%C3%B5es/1.0.0b.php"
+  },
+  "beta": {
+	"version": "1.1.0b",
+	"url": "https://fluffy-adventure.kesug.com/Atualiza%C3%A7%C3%B5es/1.1.0b"
+  },
+  "stable": {
+	"version": "1.1.0",
+	"url": "https://fluffy-adventure.kesug.com/Atualiza%C3%A7%C3%B5es/1.1.0"
+}
+}
